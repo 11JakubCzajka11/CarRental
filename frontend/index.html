@@ -4,6 +4,7 @@
     <!-- Kodowanie polskich znaków i dopasowanie widoku do telefonów -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
     <title>Wypożyczalnia Aut — AutoStart</title>
 </head>
 <body>
@@ -20,14 +21,16 @@
             <a href="#cars">Nasza flota</a> |
             <a href="#rules">Jak wypożyczyć?</a> |
             <a href="#hours">Godziny otwarcia</a> |
-            <a href="#contact">Kontakt</a>
             <a href="#about">O wypożyczalni</a> |
             <a href="#search">Szukaj</a> |
             <a href="#cars">Nasza flota</a> |
             <a href="#rules">Jak wypożyczyć?</a> |
             <a href="#hours">Godziny otwarcia</a> |
             <a href="#contact">Kontakt</a> |
+            <a href="index.html">Strona główna</a>
             <a href="add_car.html">Dodaj auto</a>
+            <a href="contact.html">Kontakt</a>
+            <a href="register.html">Rejestracja</a>
         </nav>
     </header>
 
@@ -123,48 +126,39 @@
             </table>
 
             <!-- karta pojedynczego auta -->
-            <article>
+          <article class="car-card available">
                 <h3>Auto 1</h3>
-
-                <!-- Kontener grupujący dane pod CSSa -->
                 <div class="car-info">
                     <p><strong>Rok produkcji:</strong> 2023</p>
                     <p><strong>Cena za dobę:</strong> 180 zł</p>
                 </div>
-
                 <p>Opis samochodu 1.</p>
             </article>
 
-            <article>
+            <article class="car-card available">
                 <h3>Auto 2</h3>
-
                 <div class="car-info">
                     <p><strong>Rok produkcji:</strong> 2022</p>
                     <p><strong>Cena za dobę:</strong> 210 zł</p>
                 </div>
-
                 <p>Opis samochodu 2.</p>
             </article>
 
-            <article>
+            <article class="car-card unavailable">
                 <h3>Auto 3</h3>
-
                 <div class="car-info">
                     <p><strong>Rok produkcji:</strong> 2024</p>
                     <p><strong>Cena za dobę:</strong> 390 zł</p>
                 </div>
-
                 <p>Opis samochodu 3.</p>
             </article>
 
-            <article>
+            <article class="car-card available">
                 <h3>Auto 4</h3>
-
                 <div class="car-info">
                     <p><strong>Rok produkcji:</strong> 2021</p>
                     <p><strong>Cena za dobę:</strong> 165 zł</p>
                 </div>
-
                 <p>Opis samochodu 4.</p>
             </article>
         </section>
